@@ -8,7 +8,7 @@ Deployed Wazuh SIEM on Ubuntu Server and connected Windows 11 and Kali Linux end
 
 ![Windows FIM](windows_agent_screenshots/windows_agent_FIM.jpeg)
 
-![Windows Alerts](windows_agent_screenshots/windows_agent_alerts.jpeg)
+![Windows Alerts](windows_agent_screenshots/windows_agent_%20alerts.jpeg)
 
 
 
