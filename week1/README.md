@@ -4,13 +4,18 @@
 Deployed Wazuh SIEM on Ubuntu Server and connected Windows 11 and Kali Linux endpoints for centralized security monitoring.
 
 
-### Windows Agent
+## Windows Agent
 
 ![Windows FIM](windows_agent_screenshots/windows_agent_FIM.jpeg)
 
-![Windows FIM](windows_agent_screenshots/windows_agent_alerts.jpeg)
+![Windows Alerts](windows_agent_screenshots/windows_agent_alerts.jpeg)
 
-### Kali Linux Agent
+
+
+
+
+
+## Kali Linux Agent
 
 ![Kali FIM](kali_agent_screenshot/kali_agent_FIM.jpeg)
 
