@@ -29,5 +29,5 @@ pfBlockerNG was successfully installed and verified. The package was ready for G
 
 ## Evidence
 
-`07-pfblockerng-package-installation.png`
+![pfBlockerNG Installation](screenshots/07-pfblockerng-package-installation.png)
 
