@@ -26,7 +26,8 @@ Deploy pfSense as a virtual firewall using Oracle VirtualBox to provide network 
 The pfSense virtual firewall was successfully deployed with separate WAN and LAN interfaces. It is ready for network configuration and security policy implementation.
 
 ## Evidence
-![pfSense Deployment](screenshots/01-pfsense-interfaces.png)
+![pfSense Interfaces](screenshots/01-pfsense-interfaces.png)
+![pfSense Dashboard](screenshots/02-pfsense-dashboard.png)
 
 **Screenshot:** `01-virtual-firewall-deployment.png`
 
