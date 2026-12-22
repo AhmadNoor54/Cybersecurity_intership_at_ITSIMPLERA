@@ -51,8 +51,8 @@ DNSBL successfully blocked the configured domains at the DNS resolution level. B
 
 ## Evidence
 
-- `11-dnsbl-webserver-configuration.png`
-- `12-dnsbl-custom-domain-list.png`
-- `13-dnsbl-update-validation.png`
-- `14-facebook-dns-block-verification.png`
-
+![DNSBL Webserver Configuration](screenshots/11-dnsbl-webserver-configuration.png)
+![DNSBL Custom Domain List](screenshots/12-dnsbl-custom-domain-list.png)
+![DNSBL Update Validation](screenshots/13-dnsbl-update-validation.png)
+![Facebook DNS Blocking](screenshots/14-facebook-dns-block-verification.png)
+![DNSBL Security Alerts](screenshots/15-dnsbl-security-alerts.png)
