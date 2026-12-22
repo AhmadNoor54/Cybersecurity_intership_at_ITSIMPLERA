@@ -43,8 +43,8 @@ The WAN and LAN interfaces were configured successfully. The Windows 11 client o
 
 ## Evidence
 
-- `02-network-interface-architecture.png`
-- `04-lan-dhcp-configuration.png`
-- `05-windows-client-network-settings.png`
-- `06-network-connectivity-validation.png`
+![VirtualBox Network](screenshots/03-virtualbox-network.png)
+![DHCP Configuration](screenshots/04-dhcp-configuration.png)
+![Windows IP Configuration](screenshots/05-windows-ip-configuration.png)
+![Connectivity Tests](screenshots/06-connectivity-tests.png)
 
