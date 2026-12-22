@@ -29,5 +29,4 @@ The pfSense virtual firewall was successfully deployed with separate WAN and LAN
 ![pfSense Interfaces](screenshots/01-pfsense-interfaces.png)
 ![pfSense Dashboard](screenshots/02-pfsense-dashboard.png)
 
-**Screenshot:** `01-virtual-firewall-deployment.png`
 
