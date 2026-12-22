@@ -35,7 +35,7 @@ Netherlands GeoIP blocking was configured with the Deny Both action and logging 
 
 ## Evidence
 
-- `08-maxmind-geolocation-configuration.png`
-- `09-netherlands-geoip-blocking.png`
-- `10-geoip-alias-verification.png`
+![MaxMind Configuration](screenshots/08-maxmind-geolocation-configuration.png)
+![Netherlands GeoIP Blocking](screenshots/09-netherlands-geoip-blocking.png)
+![GeoIP Alias Verification](screenshots/10-geoip-alias-verification.png)
 
